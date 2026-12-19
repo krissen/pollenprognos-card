@@ -8,143 +8,106 @@ You need Home Assistant installed and running. This card is designed for the Lov
 
 ## Step 1: Install a Pollen Data Integration
 
-Before installing the card, you need one of the supported pollen data integrations. Choose the one that provides data for your region:
+Before installing the card, you need one of the supported pollen data integrations. Choose the one that provides data for your region.
 
-### Option A: Pollenprognos (Sweden)
+### Installing an integration
 
-Install via HACS:
+#### Marketplace (recommended, Home Assistant 2026.11+)
+
+1. Go to **Settings** → **Marketplace**
+2. Search for the integration by the name given in its option below
+3. Open it, select **Install** and confirm
+4. When Home Assistant can load the integration immediately, its setup page opens after the installation. Otherwise add it via **Settings** → **Devices & services**; the Marketplace tells you when a restart is needed
+5. If an integration is not in the catalog, add its repository (the link in its option below) with **Add from link** in the Marketplace. The first time, the Marketplace asks you to connect GitHub
+
+#### HACS (Home Assistant 2026.10 and older)
 
 1. Open HACS → Integrations
 2. Click the "+" button
-3. Search for "Pollenprognos"
+3. Search for the integration by the name given in its option below
 4. Install the integration
 5. Restart Home Assistant
 6. Add the integration via Settings → Devices & Services
+
+### Option A: Pollenprognos (Sweden)
+
+**Search for**: "Pollenprognos"
 
 **Repository**: [homeassistant-pollenprognos](https://github.com/JohNan/homeassistant-pollenprognos)
 
 ### Option B: DWD Pollenflug (Germany)
 
-Install via HACS:
-
-1. Open HACS → Integrations
-2. Click the "+" button
-3. Search for "DWD Pollenflug"
-4. Install the integration
-5. Restart Home Assistant
-6. Add the integration via Settings → Devices & Services
+**Search for**: "DWD Pollenflug"
 
 **Repository**: [hacs_dwd_pollenflug](https://github.com/mampfes/hacs_dwd_pollenflug)
 
 ### Option C: Polleninformation EU (Europe)
 
-Install via HACS:
-
-1. Open HACS → Integrations
-2. Click the "+" button
-3. Search for "Polleninformation"
-4. Install the integration
-5. Restart Home Assistant
-6. Add the integration via Settings → Devices & Services
+**Search for**: "Polleninformation"
 
 **Repository**: [polleninformation](https://github.com/krissen/polleninformation)
 
 ### Option D: SILAM Pollen Allergy Sensor
 
-Install via HACS:
-
-1. Open HACS → Integrations
-2. Click the "+" button
-3. Search for "SILAM Pollen"
-4. Install the integration
-5. Restart Home Assistant
-6. Add the integration via Settings → Devices & Services
+**Search for**: "SILAM Pollen"
 
 **Repository**: [silam_pollen](https://github.com/danishru/silam_pollen)
 
 ### Option E: Kleenex Pollen Radar (Netherlands, UK, France, Italy, USA)
 
-Install via HACS:
-
-1. Open HACS → Integrations
-2. Click the "+" button
-3. Search for "Kleenex Pollen Radar"
-4. Install the integration
-5. Restart Home Assistant
-6. Add the integration via Settings → Devices & Services
+**Search for**: "Kleenex Pollen Radar"
 
 **Repository**: [kleenex_pollenradar](https://github.com/MarcoGos/kleenex_pollenradar)
 
 ### Option F: Pollen.lu (Luxembourg)
 
-Install via HACS:
-
-1. Open HACS → Integrations
-2. Click the "+" button
-3. Search for "Pollen.lu"
-4. Install the integration
-5. Restart Home Assistant
-6. Add the integration via Settings → Devices & Services
+**Search for**: "Pollen.lu"
 
 **Repository**: [pollen_lu](https://github.com/Foxi352/pollen_lu)
 
 ### Option G: Atmo France (France)
 
-Install via HACS:
-
-1. Open HACS → Integrations
-2. Click the "+" button
-3. Search for "Atmo France"
-4. Install the integration
-5. Restart Home Assistant
-6. Add the integration via Settings → Devices & Services
+**Search for**: "Atmo France"
 
 **Repository**: [atmofrance](https://github.com/sebcaps/atmofrance)
 
 ### Option H: Google Pollen Levels (Global)
 
-Install via HACS:
-
-1. Open HACS → Integrations
-2. Click the "+" button
-3. Search for "Google Pollen Levels" or "pollenlevels"
-4. Install the integration
-5. Restart Home Assistant
-6. Add the integration via Settings → Devices & Services
+**Search for**: "Google Pollen Levels" or "pollenlevels"
 
 **Repository**: [pollenlevels](https://github.com/eXPerience83/pollenlevels)
 
 ### Option I: Google Pollen (Global)
 
-Install via HACS:
+**Search for**: "Google Pollen" or "home-assistant-google-pollen"
 
-1. Open HACS → Integrations
-2. Click the "+" button
-3. Search for "Google Pollen" or "home-assistant-google-pollen"
-4. Install the integration
-5. Restart Home Assistant
-6. Add the integration via Settings → Devices & Services (requires a Google Cloud API key)
+**Requires**: a Google Cloud API key
 
 **Repository**: [home-assistant-google-pollen](https://github.com/svenove/home-assistant-google-pollen)
 
 ### Option J: MeteoSwiss / hass-swissweather (Switzerland)
 
-Install via HACS:
-
-1. Open HACS → Integrations
-2. Click the menu (⋮) → "Custom repositories"
-3. Add `https://github.com/izacus/hass-swissweather` as type "Integration"
-4. Search for "Swiss Weather" and install
-5. Restart Home Assistant
-6. Add the integration via Settings → Devices & Services. Pick a Swiss postal code, weather station and pollen station; the integration creates one device per config entry.
+**Search for**: "Swiss Weather"
 
 **Repository**: [hass-swissweather](https://github.com/izacus/hass-swissweather) (by [@izacus](https://github.com/izacus))
+
+If the integration is not in the catalog, add it as a custom repository first: in the Marketplace use **Add from link** with `https://github.com/izacus/hass-swissweather` (in HACS: menu (⋮) → "Custom repositories", type "Integration").
+
+After installing, add the integration via Settings → Devices & Services. Pick a Swiss postal code, weather station and pollen station; the integration creates one device per config entry.
 
 The card-side adapter was contributed by [@r3turnNull](https://github.com/r3turnNull) (#212). MeteoSwiss publishes only current-day measurements; `days_to_show` is fixed at 1 by the card. Supports multi-station setups via `config_entry_id`.
 
 ## Step 2: Install Pollenprognos Card
 
-### Via HACS (Recommended)
+### Marketplace (recommended, Home Assistant 2026.11+)
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=krissen&repository=pollenprognos-card&category=plugin)
+
+1. Select the button above, or go to **Settings** → **Marketplace** and search for "Pollenprognos Card"
+2. Open **pollenprognos-card**, select **Install** and confirm
+3. Reload your browser cache (Ctrl+F5 or Cmd+Shift+R). If you manage dashboard resources in YAML, the Marketplace cannot add the resource; add `/local/community/pollenprognos-card/pollenprognos-card.js` as a **JavaScript Module** yourself
+
+### HACS (Home Assistant 2026.10 and older)
 
 1. Open HACS in your Home Assistant
 2. Go to "Frontend"
@@ -214,4 +177,4 @@ For detailed troubleshooting, see the [Troubleshooting Guide](troubleshooting.md
 
 - **Card not found**: Clear your browser cache (Ctrl+Shift+R) and check for [conflicting card installations](troubleshooting.md#conflicting-card-installations)
 - **No sensors showing**: Check that sensors exist in Developer Tools > States and that [your integration version is compatible](integrations.md)
-- **Version mismatch**: Verify the [actually running version](troubleshooting.md#how-to-check-the-running-version) matches what HACS installed
+- **Version mismatch**: Verify the [actually running version](troubleshooting.md#how-to-check-the-running-version) matches what the Marketplace (or HACS) installed

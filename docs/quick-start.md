@@ -7,7 +7,7 @@ Get your first pollenprognos-card up and running in minutes!
 Before starting, make sure you have:
 
 - ✅ Installed a pollen data integration (see [installation.md](installation.md))
-- ✅ Installed the pollenprognos-card via HACS
+- ✅ Installed the pollenprognos-card via the Marketplace (or HACS on Home Assistant 2026.10 and older)
 - ✅ Verified that pollen sensors are showing in Developer Tools → States
 
 ## Adding Your First Card

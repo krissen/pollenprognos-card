@@ -2,7 +2,6 @@
 
 [![GitHub Release][releases-shield]][releases]
 [![License][license-shield]](LICENSE)
-[![hacs][hacsbadge]][hacs]
 [![Project Maintenance][maintenance-shield]][user_profile]
 [![BuyMeCoffee][buymecoffeebadge]][buymecoffee]
 
@@ -65,9 +64,17 @@ Install one of the supported integrations above. The card auto-detects which ada
 - **Badge Element**: Companion `pollenprognos-badge` shows the current pollen level as a compact HA dashboard badge, ships in the same bundle, no extra install needed
 - **Full Localization**: Dynamic language support with 15 translations following Home Assistant's language setting
 - **Extensive Customization**: Configure colors, layouts, text size, sorting, and display options through the visual editor
-- **HACS Integration**: Official HACS repository with automatic updates and easy installation
+- **Marketplace Integration**: Listed in Home Assistant's Marketplace with automatic updates and easy installation
 
 ## Installation
+
+### Marketplace (recommended, Home Assistant 2026.11+)
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=krissen&repository=pollenprognos-card&category=plugin)
+
+Go to **Settings** → **Marketplace**, search for "Pollenprognos Card", open it and select **Install**. Reload your browser after installation.
+
+### HACS (Home Assistant 2026.10 and older)
 
 Add `https://github.com/krissen/pollenprognos-card` as a custom repository in HACS and install the card. Reload your browser cache after installation.
 
@@ -127,8 +134,6 @@ Thank you to everyone who has contributed to this project:
 
 This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
 
-[hacs]: https://hacs.xyz
-[hacsbadge]: https://img.shields.io/badge/HACS-Official-blue.svg?style=for-the-badge
 [license-shield]: https://img.shields.io/github/license/krissen/pollenprognos-card.svg?style=for-the-badge
 [maintenance-shield]: https://img.shields.io/badge/maintainer-%40krissen-blue.svg?style=for-the-badge
 [releases-shield]: https://img.shields.io/github/release/krissen/pollenprognos-card.svg?style=for-the-badge
