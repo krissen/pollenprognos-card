@@ -38,7 +38,8 @@ The card must be registered as a Lovelace resource to load. The Marketplace and 
 1. Go to **Settings > Dashboards**, click the three-dot menu (top right), then **Resources**
    (Note: the Resources tab requires **Advanced Mode** enabled in your user profile)
 2. Verify an entry exists with type **JavaScript Module** pointing to one of:
-   - `/hacsfiles/pollenprognos-card/pollenprognos-card.js` (HACS install; the Marketplace serves dashboard resources from `/local/community/` instead)
+   - `/local/community/pollenprognos-card/pollenprognos-card.js` (Marketplace install)
+   - `/hacsfiles/pollenprognos-card/pollenprognos-card.js` (HACS install; this path keeps working in the Marketplace)
    - `/local/pollenprognos-card.js` (manual install)
 3. If missing, click **Add Resource** and add the appropriate URL
 4. Reload the page
@@ -60,7 +61,7 @@ _Home Assistant Companion app (iOS/Android):_
 
 _The Marketplace (or HACS) shows the right version but the card still behaves like the old one?_
 
-- In the Marketplace, open the pollenprognos-card page, use the three-dot menu and select **Install another version** to force a re-fetch of the file (in HACS > Frontend > pollenprognos-card the equivalent is the three-dot menu > **Redownload**)
+- In HACS > Frontend > pollenprognos-card (Home Assistant 2026.10 and older), open the three-dot menu and select **Redownload** to force HACS to re-fetch the file
 - Restart Home Assistant: Settings > System > three-dot menu (top right) > Restart Home Assistant
 - On some setups, the browser needs to be fully closed and reopened (not just refreshed)
 
