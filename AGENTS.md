@@ -115,7 +115,7 @@ This is a Home Assistant Lovelace card for displaying pollen forecasts. The card
 - **Unit Tests**: `npx vitest run` runs adapter contract tests and utility tests
 - **Build Validation**: Always run `npm run build` to verify changes
 - **Manual Testing**: Test in Home Assistant environment when possible
-- **HACS Validation**: CI validates HACS compatibility automatically
+- **HACS Validation**: CI validates HACS compatibility automatically (the Marketplace reads the same `hacs.json`)
 - **Integration Testing**: Test with different pollen integrations if available
 
 ### Commit Messages

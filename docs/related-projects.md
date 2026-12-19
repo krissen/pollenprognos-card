@@ -34,7 +34,7 @@ The original card for the Pollenprognos integration.
 **Cons**
 
 - Unmaintained
-- No HACS support or UI editor
+- No Marketplace support or UI editor
 - Requires manual copying of `pollen_img` to `www/` or setting `img_path`
 - Uses embedded PNG images instead of scalable SVG icons
 
@@ -64,7 +64,7 @@ A custom card for the DWD Pollenflug integration.
 - **Visual Home Assistant editor** for complete configuration without YAML editing
 - **Dynamic localization** in 17 languages that automatically follows Home Assistant's language setting
 - **Auto-detection** of available integrations and sensors
-- **HACS official repository** status with automatic updates
+- **Marketplace catalog listing** with automatic updates
 - **Multiple display modes** including minimal, daily, hourly, and twice-daily forecast layouts; icon-in-ring places the allergen symbol inside the level ring
 - **Companion badge element** (`pollenprognos-badge`) that shows the current pollen level as a compact HA dashboard badge, included in the same bundle
 

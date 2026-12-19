@@ -20,7 +20,7 @@ If the issue persists after these steps, open an issue with the diagnostic info 
 
 ### Cache and version problems
 
-**This is the single most common cause of issues.** HACS downloading a new version does not mean your browser is running it. The browser (or the HA Companion app) may serve a cached old version.
+**This is the single most common cause of issues.** The Marketplace (or HACS) downloading a new version does not mean your browser is running it. The browser (or the HA Companion app) may serve a cached old version.
 
 **Symptoms:**
 
@@ -33,12 +33,12 @@ If the issue persists after these steps, open an issue with the diagnostic info 
 
 _First: check that the resource is registered._
 
-The card must be registered as a Lovelace resource to load. HACS does this automatically, but manual installations (or failed HACS installs) may be missing it:
+The card must be registered as a Lovelace resource to load. The Marketplace and HACS do this automatically, but manual installations (or failed installs) may be missing it:
 
 1. Go to **Settings > Dashboards**, click the three-dot menu (top right), then **Resources**
    (Note: the Resources tab requires **Advanced Mode** enabled in your user profile)
 2. Verify an entry exists with type **JavaScript Module** pointing to one of:
-   - `/hacsfiles/pollenprognos-card/pollenprognos-card.js` (HACS install)
+   - `/hacsfiles/pollenprognos-card/pollenprognos-card.js` (HACS install; the Marketplace serves dashboard resources from `/local/community/` instead)
    - `/local/pollenprognos-card.js` (manual install)
 3. If missing, click **Add Resource** and add the appropriate URL
 4. Reload the page
@@ -58,9 +58,9 @@ _Home Assistant Companion app (iOS/Android):_
 4. Tap **Reset Frontend Cache**
 5. Restart the app
 
-_HACS shows the right version but the card still behaves like the old one?_
+_The Marketplace (or HACS) shows the right version but the card still behaves like the old one?_
 
-- In HACS > Frontend > pollenprognos-card, open the three-dot menu and select **Redownload** to force HACS to re-fetch the file
+- In the Marketplace, open the pollenprognos-card page, use the three-dot menu and select **Install another version** to force a re-fetch of the file (in HACS > Frontend > pollenprognos-card the equivalent is the three-dot menu > **Redownload**)
 - Restart Home Assistant: Settings > System > three-dot menu (top right) > Restart Home Assistant
 - On some setups, the browser needs to be fully closed and reopened (not just refreshed)
 
@@ -76,7 +76,7 @@ The card prints its version to the **browser console** on load. The browser cons
    - **HA Companion app**: The console is not directly accessible. Enable **Log version to console** in the card editor (see tip below) and check the version on a desktop browser instead.
 3. Look for a line like: `Pollenprognos Card: version v3.1.0`
 
-This is the **actually running** version. The value after `version` is either a git tag (e.g. `v3.1.0`) or a short commit hash when the build is not on an exact tag. If it does not match what HACS shows as installed, you have a cache problem (see above).
+This is the **actually running** version. The value after `version` is either a git tag (e.g. `v3.1.0`) or a short commit hash when the build is not on an exact tag. If it does not match what the Marketplace (or HACS) shows as installed, you have a cache problem (see above).
 
 > **Tip:** To ensure the version is always logged to the console: in the **visual editor**, open the **Advanced** section and enable **Log version to console**. In YAML mode, add `show_version: true` to your card config.
 
@@ -86,7 +86,7 @@ This card and its predecessors (Isabella Alstrom's `lovelace-pollenprognos-card`
 
 **How to check:**
 
-1. In HACS > Frontend, search for "pollen". You should only have **one** pollen card installed.
+1. In the Marketplace (or HACS > Frontend), search for "pollen". You should only have **one** pollen card installed.
 2. Check your `/config/www/` directory (via File Editor, SSH, or Samba) for leftover files:
    - `pollenprognos-card.js`
    - `lovelace-pollenprognos-card.js`
@@ -97,7 +97,7 @@ This card and its predecessors (Isabella Alstrom's `lovelace-pollenprognos-card`
 
 - Remove any old card files from `/config/www/`
 - Remove any duplicate resource entries
-- Uninstall old cards from HACS if still listed
+- Uninstall old cards from the Marketplace (or HACS) if still listed
 - Clear your cache (see above)
 
 ---
@@ -251,7 +251,7 @@ When reporting an issue, include the following. This information lets us diagnos
 
 ### 1. Card version (required)
 
-The **running** version from the browser console (not what HACS shows). See [How to check the running version](#how-to-check-the-running-version) for step-by-step instructions.
+The **running** version from the browser console (not what the Marketplace or HACS shows). See [How to check the running version](#how-to-check-the-running-version) for step-by-step instructions.
 
 ### 2. Environment (required)
 
@@ -316,7 +316,7 @@ The badge picker lists `pollenprognos-badge` only after the browser has loaded t
 
 1. Force-reload the page (Ctrl+Shift+R / Cmd+Shift+R); this is enough in most cases
 2. If the badge still does not appear, follow the full cache-clearing steps in [Cache and version problems](#cache-and-version-problems)
-3. Restarting Home Assistant (Settings > System > Restart) after a new HACS install ensures the resource is registered before the browser tries to use it
+3. Restarting Home Assistant (Settings > System > Restart) after a new Marketplace (or HACS) install ensures the resource is registered before the browser tries to use it
 
 ### Badge renders empty
 

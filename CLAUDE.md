@@ -144,7 +144,7 @@ tracker #259). Patterns to follow when editing:
 **Entry Point** (`src/index.ts`)
 
 - Imports and registers card and editor as custom elements
-- Registers with HACS custom card picker
+- Registers with the Marketplace (HACS) custom card picker
 
 ### Adapter System
 
@@ -339,12 +339,12 @@ Each adapter exports a `stubConfig*` object with all possible configuration opti
 - Writes to both `package.json` and `package-lock.json`
 - Runs automatically via `prebuild` npm script
 
-## HACS Integration
+## Marketplace Integration
 
-- Published as official HACS repository
-- `hacs.json` specifies wide country support (60+ countries)
-- `filename: "pollenprognos-card.js"` tells HACS what to download
-- GitHub releases trigger HACS updates
+- Listed in the Home Assistant Marketplace catalog
+- `hacs.json` describes the repository; the Marketplace reads this file
+- `filename: "pollenprognos-card.js"` tells the installer what to download
+- GitHub releases trigger Marketplace updates
 
 ## Common Patterns
 

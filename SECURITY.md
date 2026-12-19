@@ -4,7 +4,8 @@
 
 Security fixes are released in the latest stable version. Older releases and
 pre-releases (betas) are not patched separately, so please update to the latest
-release through HACS.
+release through the Marketplace (or HACS on Home Assistant 2026.10 and
+older).
 
 | Version               | Supported |
 | --------------------- | --------- |
@@ -53,4 +54,4 @@ Out of scope, please report these to their own maintainers:
 
 - the pollen integrations the card reads from, and their data sources
 - the Home Assistant frontend and core
-- HACS
+- the Marketplace and HACS

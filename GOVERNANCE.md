@@ -12,7 +12,8 @@ Anyone is welcome to contribute through issues and pull requests, as described
 in [CONTRIBUTING.md](CONTRIBUTING.md). Pull requests target `dev`, not
 `master`, and carry at least one label. A change is merged when the maintainer
 has reviewed it and CI passes: lint and formatting, type checking, the test
-suite, the production build and HACS validation.
+suite, the production build and HACS validation (the Marketplace reads the same
+`hacs.json`).
 
 ## Decisions
 
